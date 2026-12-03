@@ -1,4 +1,5 @@
 [
   {"cidade": "Montes Claros", "uf": "MG", "slug": "montes-claros", "data_evento": "2027-01-23", "data_d0": "2027-01-07"},
-  {"cidade": "Arapongas", "uf": "PR", "slug": "arapongas", "data_evento": "2027-01-23", "data_d0": "2027-01-07"}
+  {"cidade": "Arapongas", "uf": "PR", "slug": "arapongas", "data_evento": "2027-01-23", "data_d0": "2027-01-07"},
+  {"cidade": "Nova Iguaçu", "uf": "RJ", "slug": "nova-iguacu", "data_evento": "2027-01-24", "data_d0": "2027-01-07"}
 ]
