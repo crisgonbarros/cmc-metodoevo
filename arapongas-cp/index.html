@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!--
   CMC | Curso Mentalidade de Cura | Página de CAPTURA
-  Modelo v1.0 | Cidade: Arapongas-PR | Evento: sábado, 23/01/2027 | Endereço: https://cmc.metodoevoimpacto.com.br/arapongas-cp/
+  Modelo v1.1 | Cidade: Arapongas-PR | Evento: sábado, 23/01/2027 | Endereço: https://cmc.metodoevoimpacto.com.br/arapongas-cp/
   Arquivo publicado sempre como index.html dentro da pasta arapongas-cp/
   Pendência: ID do Meta Pixel (pixel desligado até receber o ID).
 -->
@@ -38,12 +38,12 @@
 (function(){try{var t=localStorage.getItem('cmc-tema');if(t!=='light'&&t!=='dark'){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
 </script>
 
-<!-- Fontes -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<!-- Fontes: banco compartilhado do repositório (/fonts/) -->
+<link rel="preload" href="/fonts/montserrat-v1-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/quicksand-v1-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/fontes-v1.css">
 
-<link rel="preload" as="image" href="/img/marcio-hero-v1-560.webp" imagesrcset="/img/marcio-hero-v1-560.webp 560w, /img/marcio-hero-v1-900.webp 900w" imagesizes="(min-width: 900px) 440px, 70vw">
+<link rel="preload" as="image" media="(max-width: 899px)" href="/img/marcio-hero-v1-560.webp" imagesrcset="/img/marcio-hero-v1-560.webp 560w, /img/marcio-hero-v1-900.webp 900w" imagesizes="72vw">
 
 <!-- Google Tag Manager -->
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-N3VNNXN');</script>
@@ -402,7 +402,7 @@ html[data-theme="dark"] .fld select option{background:#0c1a3a}
         <span class="selo"><i aria-hidden="true"></i>Transmitido presencialmente</span>
       </div>
       <div class="hero-copy">
-        <h1 class="hero-anim ha4">Blinde sua mente contra tudo que te puxa para baixo e descubra <span class="hl">quem você realmente é.</span></h1>
+        <h1>Blinde sua mente contra tudo que te puxa para baixo e descubra <span class="hl">quem você realmente é.</span></h1>
         <p class="sub hero-anim ha5">Em um único dia com Marcio Micheli, você vai aprender a proteger sua mente dos estímulos negativos e a reconhecer suas habilidades e os pontos que precisa desenvolver.</p>
         <p class="grupo hero-anim ha5">As inscrições abrem primeiro no grupo VIP. Entre agora e garanta seu acesso antes de todo mundo.</p>
         <div class="cta-wrap hero-anim ha6">
@@ -411,12 +411,12 @@ html[data-theme="dark"] .fld select option{background:#0c1a3a}
         </div>
       </div>
       <div class="hero-photo only-mobile">
-        <img src="/img/marcio-hero-v1-560.webp" srcset="/img/marcio-hero-v1-560.webp 560w, /img/marcio-hero-v1-900.webp 900w" sizes="(min-width: 900px) 440px, 72vw" width="560" height="840" alt="Marcio Micheli" fetchpriority="high">
+        <picture><source media="(min-width: 900px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="/img/marcio-hero-v1-560.webp" srcset="/img/marcio-hero-v1-560.webp 560w, /img/marcio-hero-v1-900.webp 900w" sizes="72vw" width="560" height="840" alt="Marcio Micheli" fetchpriority="high"></picture>
       </div>
     </div>
     <div class="hero-right only-desktop">
       <div class="hero-photo hero-anim ha3">
-        <img src="/img/marcio-hero-v1-900.webp" width="900" height="1350" alt="Marcio Micheli" fetchpriority="high">
+        <picture><source media="(max-width: 899px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="><img src="/img/marcio-hero-v1-900.webp" width="900" height="1350" alt="Marcio Micheli" fetchpriority="high"></picture>
       </div>
     </div>
   </div>
