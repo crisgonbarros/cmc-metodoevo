@@ -748,7 +748,7 @@ html[data-theme="dark"] .fld select option{background:#0c1a3a}
       pagina:CFG.pagina
     };
     try{ if(filled(CFG.scriptUrl)){ fetch(CFG.scriptUrl,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)}); } }catch(err){}
-    try{ if(window.fbq) fbq('track','Lead'); }catch(err){}
+    // Lead do Meta: disparado só pela tag de Lead do GTM (GTM-N3VNNXN, acionador de envio de formulário), com eventId. Não disparar aqui para não duplicar.
     setTimeout(function(){ if(filled(CFG.grupoUrl)) location.href=CFG.grupoUrl; else {send.textContent='Link do grupo não configurado';} },500); // atraso obrigatório de 500ms
   });
 })();
